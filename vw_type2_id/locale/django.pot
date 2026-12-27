@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-06 19:02+0000\n"
+"POT-Creation-Date: 2026-12-27 07:18+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -27,9 +27,7 @@ msgid "Contact"
 msgstr ""
 
 #: contact/templates/contact.html
-msgid ""
-"Get in touch about the VW Type 2 M-plate decoder: corrections, missing codes "
-"or questions about your bus."
+msgid "Get in touch about the VW Type 2 M-plate decoder: corrections, missing codes or questions about your bus."
 msgstr ""
 
 #: contact/templates/contact.html
@@ -73,9 +71,7 @@ msgid "2000cc dual carburettor engine with secondary air injection"
 msgstr ""
 
 #: mplate_decoder/db_strings.py
-msgid ""
-"2000cc fuel-injected engine with exhaust emission control concept of the "
-"1800cc engine (with M157 only)"
+msgid "2000cc fuel-injected engine with exhaust emission control concept of the 1800cc engine (with M157 only)"
 msgstr ""
 
 #: mplate_decoder/db_strings.py
@@ -95,9 +91,7 @@ msgid "Additional tent for interior P31"
 msgstr ""
 
 #: mplate_decoder/db_strings.py
-msgid ""
-"Adjustment mechanism for later gauging of speedometer (for rental vehicles "
-"and self-drive rentals only)"
+msgid "Adjustment mechanism for later gauging of speedometer (for rental vehicles and self-drive rentals only)"
 msgstr ""
 
 #: mplate_decoder/db_strings.py
@@ -197,9 +191,7 @@ msgid "Austria"
 msgstr ""
 
 #: mplate_decoder/db_strings.py
-msgid ""
-"Automatic step on passenger side (vehicles with two sliding doors only have "
-"the automatic step on the passenger side)"
+msgid "Automatic step on passenger side (vehicles with two sliding doors only have the automatic step on the passenger side)"
 msgstr ""
 
 #: mplate_decoder/db_strings.py
@@ -231,15 +223,11 @@ msgid "Bamboo (Beige)"
 msgstr ""
 
 #: mplate_decoder/db_strings.py
-msgid ""
-"Basic Campmobile equipment: stool, curtains, table, double bed, roof "
-"cabinet, birch paneling, floor covering, two louvered windows"
+msgid "Basic Campmobile equipment: stool, curtains, table, double bed, roof cabinet, birch paneling, floor covering, two louvered windows"
 msgstr ""
 
 #: mplate_decoder/db_strings.py
-msgid ""
-"Battery approved by research and development department and free from import "
-"duty and costs"
+msgid "Battery approved by research and development department and free from import duty and costs"
 msgstr ""
 
 #: mplate_decoder/db_strings.py
@@ -259,10 +247,7 @@ msgid "Belgium"
 msgstr ""
 
 #: mplate_decoder/db_strings.py
-msgid ""
-"Bench seat in upholstery cloth on metal partition behind cabin. Net division "
-"above closet but without net division between cabin and cargo compartment "
-"(with M503, M540 only)"
+msgid "Bench seat in upholstery cloth on metal partition behind cabin. Net division above closet but without net division between cabin and cargo compartment (with M503, M540 only)"
 msgstr ""
 
 #: mplate_decoder/db_strings.py
@@ -366,10 +351,7 @@ msgid "Burundi"
 msgstr ""
 
 #: mplate_decoder/db_strings.py
-msgid ""
-"C-shaped guiding rails on metal partition between cabin and cargo "
-"compartment and on the side opposite the sliding door (for model 211 only "
-"with M540, for model 231 only wit M120, M540)"
+msgid "C-shaped guiding rails on metal partition between cabin and cargo compartment and on the side opposite the sliding door (for model 211 only with M540, for model 231 only wit M120, M540)"
 msgstr ""
 
 #: mplate_decoder/db_strings.py
@@ -409,9 +391,7 @@ msgid "Campmobile with pop-up roof and combined gas/electric refrigerator"
 msgstr ""
 
 #: mplate_decoder/db_strings.py
-msgid ""
-"Campmobile with pop-up roof, electric refrigerator, gas stove. Similar to SO "
-"72/3 Helsinki."
+msgid "Campmobile with pop-up roof, electric refrigerator, gas stove. Similar to SO 72/3 Helsinki."
 msgstr ""
 
 #: mplate_decoder/db_strings.py
@@ -455,9 +435,7 @@ msgid "Chassis no. 2162 078 000"
 msgstr ""
 
 #: mplate_decoder/db_strings.py
-msgid ""
-"Chassis plate without prints of the maximum total mass and the maximum axle "
-"loads"
+msgid "Chassis plate without prints of the maximum total mass and the maximum axle loads"
 msgstr ""
 
 #: mplate_decoder/db_strings.py
@@ -505,9 +483,7 @@ msgid "Clock with heating time preselector, with trip counter (with M060 only)"
 msgstr ""
 
 #: mplate_decoder/db_strings.py
-msgid ""
-"Closets in cargo compartment and net partition between cabin and cargo "
-"compartment"
+msgid "Closets in cargo compartment and net partition between cabin and cargo compartment"
 msgstr ""
 
 #: mplate_decoder/db_strings.py
@@ -539,9 +515,7 @@ msgid "Columbia"
 msgstr ""
 
 #: mplate_decoder/db_strings.py
-msgid ""
-"Combined gas/electric refrigerator, with gas cooking unit, side bench in "
-"driving direction for storing gas bottles. For P21 and P22."
+msgid "Combined gas/electric refrigerator, with gas cooking unit, side bench in driving direction for storing gas bottles. For P21 and P22."
 msgstr ""
 
 #: mplate_decoder/db_strings.py
@@ -549,12 +523,7 @@ msgid "Comfort package"
 msgstr ""
 
 #: mplate_decoder/db_strings.py
-msgid ""
-"Commando vehicle equipment also usable as conversation vehicle, bureau "
-"vehicle and for similar purposes. Consisting of three-seater middle bench "
-"seat (built-in facing backwards); folding down backrest on sliding door "
-"side; one folding table; one transistorized light above table; one rubber "
-"floor cover in Passenger compartment"
+msgid "Commando vehicle equipment also usable as conversation vehicle, bureau vehicle and for similar purposes. Consisting of three-seater middle bench seat (built-in facing backwards); folding down backrest on sliding door side; one folding table; one transistorized light above table; one rubber floor cover in Passenger compartment"
 msgstr ""
 
 #: mplate_decoder/db_strings.py
@@ -570,8 +539,7 @@ msgid "Conti Blue"
 msgstr ""
 
 #: mplate_decoder/db_strings.py
-msgid ""
-"Control number for conversions or other changes from the serial production"
+msgid "Control number for conversions or other changes from the serial production"
 msgstr ""
 
 #: mplate_decoder/db_strings.py
@@ -579,9 +547,7 @@ msgid "Conversion"
 msgstr ""
 
 #: mplate_decoder/db_strings.py
-msgid ""
-"Convex outer rear-view mirrors left and right instead of mirrors with flat "
-"glass"
+msgid "Convex outer rear-view mirrors left and right instead of mirrors with flat glass"
 msgstr ""
 
 #: mplate_decoder/db_strings.py
@@ -589,9 +555,7 @@ msgid "Convex rear-view mirror on right side (not for RHD)"
 msgstr ""
 
 #: mplate_decoder/db_strings.py
-msgid ""
-"Convex rear-view mirror, outer, right. Inner rear-view mirror with shorter "
-"arm"
+msgid "Convex rear-view mirror, outer, right. Inner rear-view mirror with shorter arm"
 msgstr ""
 
 #: mplate_decoder/db_strings.py
@@ -639,21 +603,15 @@ msgid "Delta Green"
 msgstr ""
 
 #: mplate_decoder/db_strings.py
-msgid ""
-"Deluxe Campmobile with pop-up roof, folding spare tyre, combined gas/"
-"electric refrigerator, gas stove"
+msgid "Deluxe Campmobile with pop-up roof, folding spare tyre, combined gas/electric refrigerator, gas stove"
 msgstr ""
 
 #: mplate_decoder/db_strings.py
-msgid ""
-"Deluxe Campmobile with pop-up roof, folding spare tyre, electric "
-"refrigerator, snack table"
+msgid "Deluxe Campmobile with pop-up roof, folding spare tyre, electric refrigerator, snack table"
 msgstr ""
 
 #: mplate_decoder/db_strings.py
-msgid ""
-"Deluxe version (with M025, M162, M507, M616 only. In case of 1600cc engine, "
-"M171)"
+msgid "Deluxe version (with M025, M162, M507, M616 only. In case of 1600cc engine, M171)"
 msgstr ""
 
 #: mplate_decoder/db_strings.py
@@ -669,8 +627,7 @@ msgid "Denmark, Copenhagen"
 msgstr ""
 
 #: mplate_decoder/db_strings.py
-msgid ""
-"Detachable headrests for all seats in Passenger compartment (with M235 only)"
+msgid "Detachable headrests for all seats in Passenger compartment (with M235 only)"
 msgstr ""
 
 #: mplate_decoder/db_strings.py
@@ -710,9 +667,7 @@ msgid "Duty-free tyres (duty refund)"
 msgstr ""
 
 #: mplate_decoder/db_strings.py
-msgid ""
-"ECE regulations sticker \"R 10\" (with M123 only) (suppression equipment for "
-"radio reception)"
+msgid "ECE regulations sticker \"R 10\" (with M123 only) (suppression equipment for radio reception)"
 msgstr ""
 
 #: mplate_decoder/db_strings.py
@@ -736,9 +691,7 @@ msgid "Eberspacher BN4 petrol heater"
 msgstr ""
 
 #: mplate_decoder/db_strings.py
-msgid ""
-"Eberspacher BN4 petrol heater with air recirculation connection and outlet "
-"in load/passenger compartment"
+msgid "Eberspacher BN4 petrol heater with air recirculation connection and outlet in load/passenger compartment"
 msgstr ""
 
 #: mplate_decoder/db_strings.py
@@ -794,9 +747,7 @@ msgid "Exhaust emission control"
 msgstr ""
 
 #: mplate_decoder/db_strings.py
-msgid ""
-"Exhaust emission control installation and speedometer in miles instead of km "
-"(with M524 only)"
+msgid "Exhaust emission control installation and speedometer in miles instead of km (with M524 only)"
 msgstr ""
 
 #: mplate_decoder/db_strings.py
@@ -804,9 +755,7 @@ msgid "Exhaust emission control system"
 msgstr ""
 
 #: mplate_decoder/db_strings.py
-msgid ""
-"Exhaust emission control system and activated carbon container for absorbing "
-"fuel vapour"
+msgid "Exhaust emission control system and activated carbon container for absorbing fuel vapour"
 msgstr ""
 
 #: mplate_decoder/db_strings.py
@@ -826,9 +775,7 @@ msgid "Factory-prepared for Campmobile interior"
 msgstr ""
 
 #: mplate_decoder/db_strings.py
-msgid ""
-"Factory-prepared for conversion to armoured money transporter (conversion by "
-"Thiele/Bremen or Bischoff & Hamel/Hannover)"
+msgid "Factory-prepared for conversion to armoured money transporter (conversion by Thiele/Bremen or Bischoff & Hamel/Hannover)"
 msgstr ""
 
 #: mplate_decoder/db_strings.py
@@ -840,9 +787,7 @@ msgid "Fiji Islands"
 msgstr ""
 
 #: mplate_decoder/db_strings.py
-msgid ""
-"Filled in factory with double amount of petrol (used for driving on and off "
-"the train, for example)"
+msgid "Filled in factory with double amount of petrol (used for driving on and off the train, for example)"
 msgstr ""
 
 #: mplate_decoder/db_strings.py
@@ -874,8 +819,7 @@ msgid "Flamuco Green"
 msgstr ""
 
 #: mplate_decoder/db_strings.py
-msgid ""
-"Flat bows with mountings for ladder and tilt made out of synthetic material"
+msgid "Flat bows with mountings for ladder and tilt made out of synthetic material"
 msgstr ""
 
 #: mplate_decoder/db_strings.py
@@ -1007,9 +951,7 @@ msgid "Hannen Yellow"
 msgstr ""
 
 #: mplate_decoder/db_strings.py
-msgid ""
-"Hannover radio (LW, MW, FM) with automatic search, remote control, tape deck "
-"and automatic antenna connection"
+msgid "Hannover radio (LW, MW, FM) with automatic search, remote control, tape deck and automatic antenna connection"
 msgstr ""
 
 #: mplate_decoder/db_strings.py
@@ -1021,9 +963,7 @@ msgid "Hardboard interior side panels in cargo compartment"
 msgstr ""
 
 #: mplate_decoder/db_strings.py
-msgid ""
-"Harder rear torsion bars (like on Transporter version) (on model 23 only "
-"with M013, 015, 146, 177 or 609)"
+msgid "Harder rear torsion bars (like on Transporter version) (on model 23 only with M013, 015, 146, 177 or 609)"
 msgstr ""
 
 #: mplate_decoder/db_strings.py
@@ -1059,9 +999,7 @@ msgid "High roof Panelvan with high-roof sliding door"
 msgstr ""
 
 #: mplate_decoder/db_strings.py
-msgid ""
-"High-roof Bus with shelves for piling packages in cargo compartment (with "
-"M502, M515 only)"
+msgid "High-roof Bus with shelves for piling packages in cargo compartment (with M502, M515 only)"
 msgstr ""
 
 #: mplate_decoder/db_strings.py
@@ -1129,27 +1067,19 @@ msgid "Inner rear-view mirror, anti-dazzle"
 msgstr ""
 
 #: mplate_decoder/db_strings.py
-msgid ""
-"Interior as M677 with extra built-in closets and extractable vice (only with "
-"M677)"
+msgid "Interior as M677 with extra built-in closets and extractable vice (only with M677)"
 msgstr ""
 
 #: mplate_decoder/db_strings.py
-msgid ""
-"Interior panel over entire width of vehicle for lower partition between "
-"cabin and cargo compartment"
+msgid "Interior panel over entire width of vehicle for lower partition between cabin and cargo compartment"
 msgstr ""
 
 #: mplate_decoder/db_strings.py
-msgid ""
-"Interior with closets and wooden floor in the rear of the cabin, net "
-"partition between front and rear of cabin (with M117 only)"
+msgid "Interior with closets and wooden floor in the rear of the cabin, net partition between front and rear of cabin (with M117 only)"
 msgstr ""
 
 #: mplate_decoder/db_strings.py
-msgid ""
-"Interval switch on windscreen wipers and wash-wipe installation. Interval "
-"ca.6 seconds"
+msgid "Interval switch on windscreen wipers and wash-wipe installation. Interval ca.6 seconds"
 msgstr ""
 
 #: mplate_decoder/db_strings.py
@@ -1337,10 +1267,7 @@ msgid "Madagascar"
 msgstr ""
 
 #: mplate_decoder/db_strings.py
-msgid ""
-"Maintenance vehicle for communication cables. With closets, C-shaped rails, "
-"swivel chair and curtains in cargo compartment (with M120, M503, M539 only; "
-"not with M251)"
+msgid "Maintenance vehicle for communication cables. With closets, C-shaped rails, swivel chair and curtains in cargo compartment (with M120, M503, M539 only; not with M251)"
 msgstr ""
 
 #: mplate_decoder/db_strings.py
@@ -1432,20 +1359,15 @@ msgid "Middle and South America, Caribbean Sea"
 msgstr ""
 
 #: mplate_decoder/db_strings.py
-msgid ""
-"Middle bench seat (two persons), rear bench seat and interior trim in "
-"passenger compartment"
+msgid "Middle bench seat (two persons), rear bench seat and interior trim in passenger compartment"
 msgstr ""
 
 #: mplate_decoder/db_strings.py
-msgid ""
-"Middle three-person bench seat and interior trim in passenger compartment"
+msgid "Middle three-person bench seat and interior trim in passenger compartment"
 msgstr ""
 
 #: mplate_decoder/db_strings.py
-msgid ""
-"Middle three-person bench seat, rear three-person bench seat and interior "
-"trim in passenger compartment"
+msgid "Middle three-person bench seat, rear three-person bench seat and interior trim in passenger compartment"
 msgstr ""
 
 #: mplate_decoder/db_strings.py
@@ -1457,15 +1379,11 @@ msgid "Mint Green"
 msgstr ""
 
 #: mplate_decoder/db_strings.py
-msgid ""
-"Modifications for fire truck, front bumper mounted higher for taking steep "
-"slope; with laminated windscreen"
+msgid "Modifications for fire truck, front bumper mounted higher for taking steep slope; with laminated windscreen"
 msgstr ""
 
 #: mplate_decoder/db_strings.py
-msgid ""
-"Modifications for fire truck, without deformation element behind front "
-"bumper; with laminated windscreen"
+msgid "Modifications for fire truck, without deformation element behind front bumper; with laminated windscreen"
 msgstr ""
 
 #: mplate_decoder/db_strings.py
@@ -1485,9 +1403,7 @@ msgid "Motorola/USA car radio instead of Emden (with M097 only)"
 msgstr ""
 
 #: mplate_decoder/db_strings.py
-msgid ""
-"Mounting for radio-communication apparatus type ‘FuG 7b’ in glovebox "
-"(Telefunken or SEL)"
+msgid "Mounting for radio-communication apparatus type ‘FuG 7b’ in glovebox (Telefunken or SEL)"
 msgstr ""
 
 #: mplate_decoder/db_strings.py
@@ -1595,9 +1511,7 @@ msgid "Olive Green"
 msgstr ""
 
 #: mplate_decoder/db_strings.py
-msgid ""
-"One sliding window in sliding door and one in the opposite side panel of the "
-"passenger compartment"
+msgid "One sliding window in sliding door and one in the opposite side panel of the passenger compartment"
 msgstr ""
 
 #: mplate_decoder/db_strings.py
@@ -1677,9 +1591,7 @@ msgid "Paper element air filter with cyclone function for dusty regions"
 msgstr ""
 
 #: mplate_decoder/db_strings.py
-msgid ""
-"Paper element cyclone air filter without carburettor pre-heating (1300 and "
-"1600cc engines only)"
+msgid "Paper element cyclone air filter without carburettor pre-heating (1300 and 1600cc engines only)"
 msgstr ""
 
 #: mplate_decoder/db_strings.py
@@ -1699,15 +1611,11 @@ msgid "Parchment (Beige Grey)"
 msgstr ""
 
 #: mplate_decoder/db_strings.py
-msgid ""
-"Passenger seat in cabin as swivelling seat, without metal partition behind "
-"this seat"
+msgid "Passenger seat in cabin as swivelling seat, without metal partition behind this seat"
 msgstr ""
 
 #: mplate_decoder/db_strings.py
-msgid ""
-"Passenger seat instead of passenger bench seat; spare tyre in cabin (with "
-"M500 only)"
+msgid "Passenger seat instead of passenger bench seat; spare tyre in cabin (with M500 only)"
 msgstr ""
 
 #: mplate_decoder/db_strings.py
@@ -1747,9 +1655,7 @@ msgid "Pick-Up with enlarged wooden platform"
 msgstr ""
 
 #: mplate_decoder/db_strings.py
-msgid ""
-"Plate with emissions value and engine that complies to the California "
-"exhaust emission standards"
+msgid "Plate with emissions value and engine that complies to the California exhaust emission standards"
 msgstr ""
 
 #: mplate_decoder/db_strings.py
@@ -1765,9 +1671,7 @@ msgid "Police-White"
 msgstr ""
 
 #: mplate_decoder/db_strings.py
-msgid ""
-"Polyester high roof painted in body colour instead of white (with M515 or "
-"M516 only)"
+msgid "Polyester high roof painted in body colour instead of white (with M515 or M516 only)"
 msgstr ""
 
 #: mplate_decoder/db_strings.py
@@ -1787,9 +1691,7 @@ msgid "Post Yellow/Cadmium Yellow"
 msgstr ""
 
 #: mplate_decoder/db_strings.py
-msgid ""
-"Preparation for construction of Campmobile by Jurgens-Caravan in South "
-"Africa or Karmann Mobil in Germany"
+msgid "Preparation for construction of Campmobile by Jurgens-Caravan in South Africa or Karmann Mobil in Germany"
 msgstr ""
 
 #: mplate_decoder/db_strings.py
@@ -1801,8 +1703,7 @@ msgid "Prepared for low-loader Pick-Up"
 msgstr ""
 
 #: mplate_decoder/db_strings.py
-msgid ""
-"Prepared for the installation of a radio for LW, MW, SW, FM (not with M631)"
+msgid "Prepared for the installation of a radio for LW, MW, SW, FM (not with M631)"
 msgstr ""
 
 #: mplate_decoder/db_strings.py
@@ -1814,15 +1715,11 @@ msgid "Production number for special, documented built-ins"
 msgstr ""
 
 #: mplate_decoder/db_strings.py
-msgid ""
-"Production number indicating a special note in the German licence papers, "
-"saying that a Trumatic SB 2000 gas heater has been fitted"
+msgid "Production number indicating a special note in the German licence papers, saying that a Trumatic SB 2000 gas heater has been fitted"
 msgstr ""
 
 #: mplate_decoder/db_strings.py
-msgid ""
-"Production number to indicate small special built-ins or deflections from "
-"the serial production"
+msgid "Production number to indicate small special built-ins or deflections from the serial production"
 msgstr ""
 
 #: mplate_decoder/db_strings.py
@@ -1874,9 +1771,7 @@ msgid "Reef Blue"
 msgstr ""
 
 #: mplate_decoder/db_strings.py
-msgid ""
-"Removable prints \"Deutsche Bundespost\", \"Fernmeldedienst\" and post horn "
-"logo"
+msgid "Removable prints \"Deutsche Bundespost\", \"Fernmeldedienst\" and post horn logo"
 msgstr ""
 
 #: mplate_decoder/db_strings.py
@@ -1956,14 +1851,11 @@ msgid "SO67, Westfalia Campmobile 67A"
 msgstr ""
 
 #: mplate_decoder/db_strings.py
-msgid ""
-"SO67, Westfalia Campmobile 67B. As interior 67A but with additional pop-up "
-"roof, bed and built-in roof luggage rack"
+msgid "SO67, Westfalia Campmobile 67B. As interior 67A but with additional pop-up roof, bed and built-in roof luggage rack"
 msgstr ""
 
 #: mplate_decoder/db_strings.py
-msgid ""
-"SO67, Westfalia Campmobile 67D. As interior 67B but with additional tent"
+msgid "SO67, Westfalia Campmobile 67D. As interior 67B but with additional tent"
 msgstr ""
 
 #: mplate_decoder/db_strings.py
@@ -1991,9 +1883,7 @@ msgid "Sahara Yellow"
 msgstr ""
 
 #: mplate_decoder/db_strings.py
-msgid ""
-"Salzgitter radio (FM) with tape player connection and traffic broadcast "
-"decoder connection"
+msgid "Salzgitter radio (FM) with tape player connection and traffic broadcast decoder connection"
 msgstr ""
 
 #: mplate_decoder/db_strings.py
@@ -2037,8 +1927,7 @@ msgid "Seatbelts for USA and Canada"
 msgstr ""
 
 #: mplate_decoder/db_strings.py
-msgid ""
-"Seatbelts for all factory-mounted seats in cabin and in passenger compartment"
+msgid "Seatbelts for all factory-mounted seats in cabin and in passenger compartment"
 msgstr ""
 
 #: mplate_decoder/db_strings.py
@@ -2086,15 +1975,11 @@ msgid "Side turn signals and inner rear-view mirror"
 msgstr ""
 
 #: mplate_decoder/db_strings.py
-msgid ""
-"Side turn signals, altered handbrake handle, white front turn signal lenses"
+msgid "Side turn signals, altered handbrake handle, white front turn signal lenses"
 msgstr ""
 
 #: mplate_decoder/db_strings.py
-msgid ""
-"Side-mounted turn signals, altered handbrake handle, white front turn "
-"signals, without emergency light system, without hazard light system (France "
-"and Italy only)"
+msgid "Side-mounted turn signals, altered handbrake handle, white front turn signals, without emergency light system, without hazard light system (France and Italy only)"
 msgstr ""
 
 #: mplate_decoder/db_strings.py
@@ -2126,10 +2011,7 @@ msgid "Silver Metallic"
 msgstr ""
 
 #: mplate_decoder/db_strings.py
-msgid ""
-"Simplified heating system with special heater boxes, no isolation on hot-air "
-"ducting, no noise isolation on front of car and on front wheel arches. Extra "
-"fresh-air ventilator and cabin-door ventilation (not with M60,M141,M505)"
+msgid "Simplified heating system with special heater boxes, no isolation on hot-air ducting, no noise isolation on front of car and on front wheel arches. Extra fresh-air ventilator and cabin-door ventilation (not with M60,M141,M505)"
 msgstr ""
 
 #: mplate_decoder/db_strings.py
@@ -2189,16 +2071,11 @@ msgid "Special engine to comply with Austrian regulations (1600cc, 50bhp)"
 msgstr ""
 
 #: mplate_decoder/db_strings.py
-msgid ""
-"Special options package comprising: back-up lamps (M047); rear-window "
-"defroster (M102); emergency warning lights; dual-circuit brake warning "
-"light; padded dashboard (for LHD)"
+msgid "Special options package comprising: back-up lamps (M047); rear-window defroster (M102); emergency warning lights; dual-circuit brake warning light; padded dashboard (for LHD)"
 msgstr ""
 
 #: mplate_decoder/db_strings.py
-msgid ""
-"Special options package comprising: hazard lights; dual-circuit brake "
-"warning light; padded dashboard (for LHD)"
+msgid "Special options package comprising: hazard lights; dual-circuit brake warning light; padded dashboard (for LHD)"
 msgstr ""
 
 #: mplate_decoder/db_strings.py
@@ -2206,9 +2083,7 @@ msgid "Special sales campaign for \"Champagne Edition II\""
 msgstr ""
 
 #: mplate_decoder/db_strings.py
-msgid ""
-"Special sales campaign for \"Champagne Edition\", paint colour Agata Brown "
-"with Atlas White roof; interior cloth in Parchment (beige grey)"
+msgid "Special sales campaign for \"Champagne Edition\", paint colour Agata Brown with Atlas White roof; interior cloth in Parchment (beige grey)"
 msgstr ""
 
 #: mplate_decoder/db_strings.py
@@ -2292,9 +2167,7 @@ msgid "Suppression equipment for radio reception"
 msgstr ""
 
 #: mplate_decoder/db_strings.py
-msgid ""
-"Surveyor measuring group vehicle. Same as M541 but with swivelling seat and "
-"table on division wall instead of bench (with M541 only)"
+msgid "Surveyor measuring group vehicle. Same as M541 but with swivelling seat and table on division wall instead of bench (with M541 only)"
 msgstr ""
 
 #: mplate_decoder/db_strings.py
@@ -2310,9 +2183,7 @@ msgid "Syria"
 msgstr ""
 
 #: mplate_decoder/db_strings.py
-msgid ""
-"Tachograph \"Diehl Co-Pilot\" (MotoMeter) instead of standard speedometer "
-"(not in combination with M020)"
+msgid "Tachograph \"Diehl Co-Pilot\" (MotoMeter) instead of standard speedometer (not in combination with M020)"
 msgstr ""
 
 #: mplate_decoder/db_strings.py
@@ -2360,16 +2231,11 @@ msgid "The Netherlands"
 msgstr ""
 
 #: mplate_decoder/db_strings.py
-msgid ""
-"Three-point safety belts for driver and outer passenger seat, two-point "
-"safety belt for middle seat (only in case of two-person Passenger seat in "
-"cabin)"
+msgid "Three-point safety belts for driver and outer passenger seat, two-point safety belt for middle seat (only in case of two-person Passenger seat in cabin)"
 msgstr ""
 
 #: mplate_decoder/db_strings.py
-msgid ""
-"Three-point safety belts for driver and passenger seat with roll-up "
-"automatic and push-button lock"
+msgid "Three-point safety belts for driver and passenger seat with roll-up automatic and push-button lock"
 msgstr ""
 
 #: mplate_decoder/db_strings.py
@@ -2485,9 +2351,7 @@ msgid "Two halogen foglamps on front"
 msgstr ""
 
 #: mplate_decoder/db_strings.py
-msgid ""
-"Two head cushions, one back support, one belly support, guiding rail lock "
-"for stretcher; without infusion hooks"
+msgid "Two head cushions, one back support, one belly support, guiding rail lock for stretcher; without infusion hooks"
 msgstr ""
 
 #: mplate_decoder/db_strings.py
@@ -2499,9 +2363,7 @@ msgid "Two reversing lights"
 msgstr ""
 
 #: mplate_decoder/db_strings.py
-msgid ""
-"Two-person Passenger seat instead of single Passenger seat in cabin, spare "
-"tyre in left side of luggage compartment (not with M500)"
+msgid "Two-person Passenger seat instead of single Passenger seat in cabin, spare tyre in left side of luggage compartment (not with M500)"
 msgstr ""
 
 #: mplate_decoder/db_strings.py
@@ -2521,15 +2383,11 @@ msgid "Type 4"
 msgstr ""
 
 #: mplate_decoder/db_strings.py
-msgid ""
-"Type labelling of seat mounting and identification plate for England and "
-"Ireland"
+msgid "Type labelling of seat mounting and identification plate for England and Ireland"
 msgstr ""
 
 #: mplate_decoder/db_strings.py
-msgid ""
-"Tyres approved by research and development department and free from import "
-"duty and costs"
+msgid "Tyres approved by research and development department and free from import duty and costs"
 msgstr ""
 
 #: mplate_decoder/db_strings.py
@@ -2569,10 +2427,7 @@ msgid "Upper division between cabin and cargo compartment"
 msgstr ""
 
 #: mplate_decoder/db_strings.py
-msgid ""
-"Upper division between cabin and cargo compartment. Fibreboard door panel in "
-"sliding door (Type 21: with air vents in rear side panels of cargo "
-"compartment)"
+msgid "Upper division between cabin and cargo compartment. Fibreboard door panel in sliding door (Type 21: with air vents in rear side panels of cargo compartment)"
 msgstr ""
 
 #: mplate_decoder/db_strings.py
@@ -2580,25 +2435,15 @@ msgid "Upper fibreboard partition (with M013, 015, 146 or 177 only)"
 msgstr ""
 
 #: mplate_decoder/db_strings.py
-msgid ""
-"Upper partition between cabin and passenger compartment with sliding window "
-"(only with M500)"
+msgid "Upper partition between cabin and passenger compartment with sliding window (only with M500)"
 msgstr ""
 
 #: mplate_decoder/db_strings.py
-msgid ""
-"VW Ambulance according to requirement DIN 75080: two foglamps on bumper (in "
-"bumpers on 1968 1969 1970 1971 1972 models), protection plates for bottom, "
-"maximum tyre inflation written above the wheels, symbol notification of "
-"knobs on windscreen, reinforcement under upholstery for mounting of fire "
-"extinguishers in cabin, additional mountings for several pieces of equipment "
-"according to DIN requirement, transparent battery cases (only with M623)"
+msgid "VW Ambulance according to requirement DIN 75080: two foglamps on bumper (in bumpers on 1968 1969 1970 1971 1972 models), protection plates for bottom, maximum tyre inflation written above the wheels, symbol notification of knobs on windscreen, reinforcement under upholstery for mounting of fire extinguishers in cabin, additional mountings for several pieces of equipment according to DIN requirement, transparent battery cases (only with M623)"
 msgstr ""
 
 #: mplate_decoder/db_strings.py
-msgid ""
-"VW Automatic Shiftstick (semi-automatic transmission). Type 1/1300, 1500, "
-"1600 engines."
+msgid "VW Automatic Shiftstick (semi-automatic transmission). Type 1/1300, 1500, 1600 engines."
 msgstr ""
 
 #: mplate_decoder/db_strings.py
@@ -2606,8 +2451,7 @@ msgid "VW Kombi as traffic accident vehicle"
 msgstr ""
 
 #: mplate_decoder/db_strings.py
-msgid ""
-"VW Kombi as traffic accident vehicle with additional roof platform and ladder"
+msgid "VW Kombi as traffic accident vehicle with additional roof platform and ladder"
 msgstr ""
 
 #: mplate_decoder/db_strings.py
@@ -2627,9 +2471,7 @@ msgid "Various parts not mounted; these parts sent via the CKD department"
 msgstr ""
 
 #: mplate_decoder/db_strings.py
-msgid ""
-"Various special constructions for German Army purposes (with M149 only. In "
-"case of model 265, with M101, M178, M207, M209 only)"
+msgid "Various special constructions for German Army purposes (with M149 only. In case of model 265, with M101, M178, M207, M209 only)"
 msgstr ""
 
 #: mplate_decoder/db_strings.py
@@ -2653,9 +2495,7 @@ msgid "Ventilation window in cabin door on driver's side"
 msgstr ""
 
 #: mplate_decoder/db_strings.py
-msgid ""
-"Ventilation window in rear Passenger door and in the window opposite this "
-"door (two windows in total)"
+msgid "Ventilation window in rear Passenger door and in the window opposite this door (two windows in total)"
 msgstr ""
 
 #: mplate_decoder/db_strings.py
@@ -2663,9 +2503,7 @@ msgid "Ventilation window in rear side panel opposite sliding door"
 msgstr ""
 
 #: mplate_decoder/db_strings.py
-msgid ""
-"Ventilation window in sliding door and in all windows opposite sliding door "
-"in the Passenger compartment (three windows in total)"
+msgid "Ventilation window in sliding door and in all windows opposite sliding door in the Passenger compartment (three windows in total)"
 msgstr ""
 
 #: mplate_decoder/db_strings.py
@@ -2673,9 +2511,7 @@ msgid "Ventilation windows in cabin doors"
 msgstr ""
 
 #: mplate_decoder/db_strings.py
-msgid ""
-"Ventilation windows in sliding doors (two windows in total) (when ordered "
-"with M520)"
+msgid "Ventilation windows in sliding doors (two windows in total) (when ordered with M520)"
 msgstr ""
 
 #: mplate_decoder/db_strings.py
@@ -2719,9 +2555,7 @@ msgid "Whitewall tyres"
 msgstr ""
 
 #: mplate_decoder/db_strings.py
-msgid ""
-"Window in sliding door (in case of double sliding door, there is a window in "
-"both sliding doors)"
+msgid "Window in sliding door (in case of double sliding door, there is a window in both sliding doors)"
 msgstr ""
 
 #: mplate_decoder/db_strings.py
@@ -2741,21 +2575,15 @@ msgid "Windscreen-wiper blades and arms under customs seal"
 msgstr ""
 
 #: mplate_decoder/db_strings.py
-msgid ""
-"With \"Fernmeldedienst\" (\"telecommunications department\") and post horn "
-"stickers"
+msgid "With \"Fernmeldedienst\" (\"telecommunications department\") and post horn stickers"
 msgstr ""
 
 #: mplate_decoder/db_strings.py
-msgid ""
-"With American parts and constructions for the Campmobile versions P21, P22 "
-"and P27: free of import duty (with M609 only)"
+msgid "With American parts and constructions for the Campmobile versions P21, P22 and P27: free of import duty (with M609 only)"
 msgstr ""
 
 #: mplate_decoder/db_strings.py
-msgid ""
-"With US-specific sealed beam headlamps, for M027: with US-specific carriers "
-"for catalysts (only with M524)"
+msgid "With US-specific sealed beam headlamps, for M027: with US-specific carriers for catalysts (only with M524)"
 msgstr ""
 
 #: mplate_decoder/db_strings.py
@@ -2783,27 +2611,19 @@ msgid "With chrome trim and sun visor without mirror"
 msgstr ""
 
 #: mplate_decoder/db_strings.py
-msgid ""
-"With dust-protected air intake, larger oil bath air cleaner and additional "
-"dust sealing"
+msgid "With dust-protected air intake, larger oil bath air cleaner and additional dust sealing"
 msgstr ""
 
 #: mplate_decoder/db_strings.py
-msgid ""
-"With electrical installation for Japan: with side turn signals front, back-"
-"up lamps, with parking light front and rear, without licence-plate light and "
-"engine that complies to Japanese exhaust regulations (with M26 and M187 only)"
+msgid "With electrical installation for Japan: with side turn signals front, back-up lamps, with parking light front and rear, without licence-plate light and engine that complies to Japanese exhaust regulations (with M26 and M187 only)"
 msgstr ""
 
 #: mplate_decoder/db_strings.py
-msgid ""
-"With fixed windows in passenger compartment instead of ventilation windows"
+msgid "With fixed windows in passenger compartment instead of ventilation windows"
 msgstr ""
 
 #: mplate_decoder/db_strings.py
-msgid ""
-"With folding spare tyre instead of regular spare tyre, plus 12V air "
-"compressor and 12V connection on dashboard"
+msgid "With folding spare tyre instead of regular spare tyre, plus 12V air compressor and 12V connection on dashboard"
 msgstr ""
 
 #: mplate_decoder/db_strings.py
@@ -2827,9 +2647,7 @@ msgid "With outer and centre underfloor plates"
 msgstr ""
 
 #: mplate_decoder/db_strings.py
-msgid ""
-"With pedestal and double pulley for the later installation of a second "
-"generator (not in combination with M153, M157 and M251)"
+msgid "With pedestal and double pulley for the later installation of a second generator (not in combination with M153, M157 and M251)"
 msgstr ""
 
 #: mplate_decoder/db_strings.py
@@ -2853,9 +2671,7 @@ msgid "With seatbelt mounting points for folding seat in rear compartment"
 msgstr ""
 
 #: mplate_decoder/db_strings.py
-msgid ""
-"With second hot-air outlet in metal Partition as in ambulance (with M500 "
-"only)"
+msgid "With second hot-air outlet in metal Partition as in ambulance (with M500 only)"
 msgstr ""
 
 #: mplate_decoder/db_strings.py
@@ -2867,14 +2683,11 @@ msgid "With steering lock"
 msgstr ""
 
 #: mplate_decoder/db_strings.py
-msgid ""
-"With upholstery on floor above engine, the rear corners and the rear hatch "
-"(with M013, 015, 146 or 177 only)"
+msgid "With upholstery on floor above engine, the rear corners and the rear hatch (with M013, 015, 146 or 177 only)"
 msgstr ""
 
 #: mplate_decoder/db_strings.py
-msgid ""
-"With upholstery on the boot floor, the sides of the boot and the rear hatch"
+msgid "With upholstery on the boot floor, the sides of the boot and the rear hatch"
 msgstr ""
 
 #: mplate_decoder/db_strings.py
@@ -2926,9 +2739,7 @@ msgid "Without inner rear-view mirror"
 msgstr ""
 
 #: mplate_decoder/db_strings.py
-msgid ""
-"Without metal division between cabin and cargo compartment, passenger seat "
-"adjustable on rails"
+msgid "Without metal division between cabin and cargo compartment, passenger seat adjustable on rails"
 msgstr ""
 
 #: mplate_decoder/db_strings.py
@@ -2960,9 +2771,7 @@ msgid "Without seats in rear"
 msgstr ""
 
 #: mplate_decoder/db_strings.py
-msgid ""
-"Without side and rear windows in passenger compartment (preparation for "
-"Westfalia isolation windows)"
+msgid "Without side and rear windows in passenger compartment (preparation for Westfalia isolation windows)"
 msgstr ""
 
 #: mplate_decoder/db_strings.py
@@ -2970,9 +2779,7 @@ msgid "Without sidegates and tailgate"
 msgstr ""
 
 #: mplate_decoder/db_strings.py
-msgid ""
-"Without sliding door; in case of double sliding door version (M520), both "
-"sliding doors left out"
+msgid "Without sliding door; in case of double sliding door version (M520), both sliding doors left out"
 msgstr ""
 
 #: mplate_decoder/db_strings.py
@@ -3008,29 +2815,19 @@ msgid "Wooden floor in cargo compartment"
 msgstr ""
 
 #: mplate_decoder/db_strings.py
-msgid ""
-"Wooden floor panels with built-in guide rails for mounting tools and "
-"instruments (only with M502 or bench seats)"
+msgid "Wooden floor panels with built-in guide rails for mounting tools and instruments (only with M502 or bench seats)"
 msgstr ""
 
 #: mplate_decoder/db_strings.py
-msgid ""
-"Wooden floor panels with built-in guiding rails (also in side panels and on "
-"floor above engine compartment) for mounting tools and instruments"
+msgid "Wooden floor panels with built-in guiding rails (also in side panels and on floor above engine compartment) for mounting tools and instruments"
 msgstr ""
 
 #: mplate_decoder/db_strings.py
-msgid ""
-"Workshop vehicle for Deutsche Bundespost (German Mail) with C-shaped rails "
-"and net partition between Cargo compartment and cabin, with extra built-in "
-"closets and vice (with M500, M502, M539 only)"
+msgid "Workshop vehicle for Deutsche Bundespost (German Mail) with C-shaped rails and net partition between Cargo compartment and cabin, with extra built-in closets and vice (with M500, M502, M539 only)"
 msgstr ""
 
 #: mplate_decoder/db_strings.py
-msgid ""
-"Workshop vehicle for Deutsche Bundespost (German Mail) with C-shaped rails "
-"and net partition between cargo compartment and cabin (with M500, M502, M539 "
-"only)"
+msgid "Workshop vehicle for Deutsche Bundespost (German Mail) with C-shaped rails and net partition between cargo compartment and cabin (with M500, M502, M539 only)"
 msgstr ""
 
 #: mplate_decoder/db_strings.py
@@ -3126,9 +2923,7 @@ msgid "Zambia, Lourenco Marques"
 msgstr ""
 
 #: mplate_decoder/db_strings.py
-msgid ""
-"Zeiss-Ikon safety lock for rear panel lid (available with M145, one key "
-"combination)"
+msgid "Zeiss-Ikon safety lock for rear panel lid (available with M145, one key combination)"
 msgstr ""
 
 #: mplate_decoder/db_strings.py
@@ -3137,9 +2932,7 @@ msgstr ""
 
 #: mplate_decoder/forms.py
 #, python-brace-format
-msgid ""
-"Minimum digits: {MODEL_6869_YEAR_CHASSIS_NR_LEN} (mod. 68-68) or "
-"{MODEL_7079_YEAR_CHASSIS_NR_LEN} digits (mod. 70-79)"
+msgid "Minimum digits: {MODEL_6869_YEAR_CHASSIS_NR_LEN} (mod. 68-68) or {MODEL_7079_YEAR_CHASSIS_NR_LEN} digits (mod. 70-79)"
 msgstr ""
 
 #: mplate_decoder/forms.py
@@ -3183,9 +2976,7 @@ msgstr ""
 
 #: mplate_decoder/forms.py
 #, python-brace-format
-msgid ""
-"Minimum paint and interior code length: {PAINT_AND_INTERIOR_LEN} digits or "
-"letters"
+msgid "Minimum paint and interior code length: {PAINT_AND_INTERIOR_LEN} digits or letters"
 msgstr ""
 
 #: mplate_decoder/forms.py
@@ -3211,9 +3002,7 @@ msgstr ""
 
 #: mplate_decoder/forms.py
 #, python-brace-format
-msgid ""
-"Minimum destination country length: {EXPORT_DESTINATION_LEN} letters or "
-"digits"
+msgid "Minimum destination country length: {EXPORT_DESTINATION_LEN} letters or digits"
 msgstr ""
 
 #: mplate_decoder/forms.py
@@ -3408,15 +3197,11 @@ msgstr ""
 
 #: mplate_decoder/models.py
 #, python-brace-format
-msgid ""
-"Invalid model year code length: {model_year_code_len}, code "
-"{model_year_code}, chassis no. {chassis_number_short}"
+msgid "Invalid model year code length: {model_year_code_len}, code {model_year_code}, chassis no. {chassis_number_short}"
 msgstr ""
 
 #: mplate_decoder/models.py
-msgid ""
-"MplateDecoder requires either an m-plate or chassis_number with encoded "
-"production date"
+msgid "MplateDecoder requires either an m-plate or chassis_number with encoded production date"
 msgstr ""
 
 #: mplate_decoder/models.py
@@ -3575,19 +3360,15 @@ msgid "VW Bus M-plate decoder: Type 2 Bay Window option codes explained"
 msgstr ""
 
 #: mplate_decoder/templates/mplate_decoder/index.html
-msgid ""
-"What the M-plate of a 1968–1979 VW Type 2 Bay Window bus is, where to find "
-"it and what its option codes, paint codes and dates mean."
+msgid "What the M-plate of a 1968–1979 VW Type 2 Bay Window bus is, where to find it and what its option codes, paint codes and dates mean."
 msgstr ""
 
 #: mplate_decoder/templates/mplate_decoder/index.html
 msgid ""
 "\n"
 "      The M-plate is one of the identification plates found on VW busses. \n"
-"      Short for <em>Mehraustattung</em> (optional extras in German), it "
-"contains\n"
-"      production codes with information about equipment, manufacturing date, "
-"destination, specs and more.\n"
+"      Short for <em>Mehraustattung</em> (optional extras in German), it contains\n"
+"      production codes with information about equipment, manufacturing date, destination, specs and more.\n"
 "    "
 msgstr ""
 
@@ -3603,15 +3384,12 @@ msgstr ""
 #, python-format
 msgid ""
 "\n"
-"    Image modified from <a href=\"%(url_img)s\">The Samba forum</a> and <a "
-"href=\"%(url_img)s\">album</a>\n"
+"    Image modified from <a href=\"%(url_img)s\">The Samba forum</a> and <a href=\"%(url_img)s\">album</a>\n"
 "    "
 msgstr ""
 
 #: mplate_decoder/templates/mplate_decoder/index.html
-msgid ""
-"<strong>Before model year 1977</strong>: the M-plate is located on the metal "
-"partition behind the driver's seat (passenger's seat for RHD vehicles)."
+msgid "<strong>Before model year 1977</strong>: the M-plate is located on the metal partition behind the driver's seat (passenger's seat for RHD vehicles)."
 msgstr ""
 
 #: mplate_decoder/templates/mplate_decoder/index.html
@@ -3627,9 +3405,7 @@ msgid ""
 msgstr ""
 
 #: mplate_decoder/templates/mplate_decoder/index.html
-msgid ""
-"<strong>Model year 1977 and after</strong>: the M-plate is located under the "
-"dashboard, on top of the metal fresh air pipe."
+msgid "<strong>Model year 1977 and after</strong>: the M-plate is located under the dashboard, on top of the metal fresh air pipe."
 msgstr ""
 
 #: mplate_decoder/templates/mplate_decoder/index.html
@@ -3642,10 +3418,7 @@ msgid "M-plate decoder"
 msgstr ""
 
 #: mplate_decoder/templates/mplate_decoder/index.html
-msgid ""
-"Use the automatic decoder to find out more about the original configuration, "
-"equipment and extras for a Type 2 bus. Simply choose the model year and fill "
-"in the M-plate fields."
+msgid "Use the automatic decoder to find out more about the original configuration, equipment and extras for a Type 2 bus. Simply choose the model year and fill in the M-plate fields."
 msgstr ""
 
 #: mplate_decoder/templates/mplate_decoder/index.html
@@ -3662,9 +3435,7 @@ msgid "VW Type 2 production statistics from 4,000+ decoded M-plates"
 msgstr ""
 
 #: mplate_decoder/templates/mplate_decoder/metrics.html
-msgid ""
-"Models, model years, paint colours and destination countries of VW Type 2 "
-"buses, from the M-plates decoded on this site."
+msgid "Models, model years, paint colours and destination countries of VW Type 2 buses, from the M-plates decoded on this site."
 msgstr ""
 
 #: mplate_decoder/templates/mplate_decoder/metrics.html
@@ -3712,9 +3483,7 @@ msgid "About this site"
 msgstr ""
 
 #: mplate_decoder/templates/mplate_decoder/mplate_about.html
-msgid ""
-"Why this VW Type 2 M-plate decoder exists, where its data comes from, its "
-"privacy policy and disclaimer."
+msgid "Why this VW Type 2 M-plate decoder exists, where its data comes from, its privacy policy and disclaimer."
 msgstr ""
 
 #: mplate_decoder/templates/mplate_decoder/mplate_about.html
@@ -3722,81 +3491,55 @@ msgid ""
 "\n"
 "## About this site\n"
 "\n"
-"This site provides means to identify and understand the origin of Volkswagen "
-"Type 2 busses\n"
-"from years 1967 to 1979. At this time, via an online M-Plate decoder, but it "
-"might expand in the future.\n"
-"M-Plates were metallic plates present in all VW busses, which contained a "
-"set of alphanumeric production\n"
+"This site provides means to identify and understand the origin of Volkswagen Type 2 busses\n"
+"from years 1967 to 1979. At this time, via an online M-Plate decoder, but it might expand in the future.\n"
+"M-Plates were metallic plates present in all VW busses, which contained a set of alphanumeric production\n"
 "codes to identify a vehicle.\n"
 "\n"
-"The site was created as a result of the [original VW M-Plate decoder]"
-"(https://web.archive.org/web/20181005162116/http://www.vw-mplate.com/mcode."
-"php)\n"
-"going offline, as a personal project to decode the author's own M-Plate and "
-"to experiment with code. From there,\n"
-"it evolved into a public website to share this tool with other vintage bus "
-"owners from the aircooled community. \n"
+"The site was created as a result of the [original VW M-Plate decoder](https://web.archive.org/web/20181005162116/http://www.vw-mplate.com/mcode.php)\n"
+"going offline, as a personal project to decode the author's own M-Plate and to experiment with code. From there,\n"
+"it evolved into a public website to share this tool with other vintage bus owners from the aircooled community. \n"
 "\n"
-"The data used to decode the M-plates comes mainly from these sources, and "
-"keeps getting expanded every time a user finds out more about\n"
+"The data used to decode the M-plates comes mainly from these sources, and keeps getting expanded every time a user finds out more about\n"
 "an unknown code and shares it with the community:\n"
 "\n"
-"- [VW Transporter and Microbus, Specification Guide 1967-1979](https://www."
-"crowood.com/details.asp?isbn=9781847974808) - by Vincent Molenaar and "
-"Alexander Prinz\n"
+"- [VW Transporter and Microbus, Specification Guide 1967-1979](https://www.crowood.com/details.asp?isbn=9781847974808) - by Vincent Molenaar and Alexander Prinz\n"
 "- [TheSamba.com forum](https://www.thesamba.com/vw/forum/viewforum.php?f=5)\n"
 "- [forum.bulli.org forum](https://forum.bulli.org/)\n"
 "- [type2.com](http://www.type2.com/m-codes/t2mcodes.html)\n"
 "- [Rolf-Stephan Badura's VW T2 Bulli site](https://www.vw-t2-bulli.de)\n"
 "\n"
-"Thanks so much to the authors of those resources and to everyone who share "
-"their knowledge. The M-plate decoder would not have been possible without "
-"that vast collaborative effort.\n"
+"Thanks so much to the authors of those resources and to everyone who share their knowledge. The M-plate decoder would not have been possible without that vast collaborative effort.\n"
 "\n"
 "## Privacy policy\n"
 "\n"
-"This is a hobby site without a commercial purpose and without intention to "
-"seek financial profit. The stored database data\n"
-"will never be submitted to third parties or used for other purposes than "
-"improving the site and providing a better\n"
+"This is a hobby site without a commercial purpose and without intention to seek financial profit. The stored database data\n"
+"will never be submitted to third parties or used for other purposes than improving the site and providing a better\n"
 "service to its users.\n"
 "\n"
 "The code for this site is Open Source. You can explore it and contribute\n"
-"to the [`vw-type2-id` project on GitLab](https://gitlab.com/vw-type2/vw-"
-"type2-id).\n"
+"to the [`vw-type2-id` project on GitLab](https://gitlab.com/vw-type2/vw-type2-id).\n"
 "\n"
 "The site's backend has a database that stores:\n"
 "\n"
-"- The original data submitted through the M-plate form, along with some of "
-"the decoded values computed from that data (e.g. model year in readable "
-"form).\n"
+"- The original data submitted through the M-plate form, along with some of the decoded values computed from that data (e.g. model year in readable form).\n"
 "- The creation date and last update date of the submitted M-plate data.\n"
-"- If the user has chosen to create an account on the site, their user name, "
-"e-mail and last login date.\n"
+"- If the user has chosen to create an account on the site, their user name, e-mail and last login date.\n"
 "\n"
-"If you've used this service without creating an account and would like to "
-"have the data for a particular M-plate removed or amended, feel free to "
-"[contact the author](#contact).\n"
-"If you have created an account, you already have full control over your data "
-"and should be able to either remove or change the data on the `My M-plates` "
-"section.\n"
+"If you've used this service without creating an account and would like to have the data for a particular M-plate removed or amended, feel free to [contact the author](#contact).\n"
+"If you have created an account, you already have full control over your data and should be able to either remove or change the data on the `My M-plates` section.\n"
 "\n"
 "## Disclaimer\n"
 "\n"
-"The decoded vehicle data produced on this site comes from multiple sources. "
-"Despite best efforts to provide accurate data,\n"
-"it has to be noted that it comes from volunteer research over 40+ years of "
-"history of these vehicles.\n"
+"The decoded vehicle data produced on this site comes from multiple sources. Despite best efforts to provide accurate data,\n"
+"it has to be noted that it comes from volunteer research over 40+ years of history of these vehicles.\n"
 "\n"
-"As such, data is neither guaranteed to be accurate nor to have any legal "
-"validity. It should be considered as orientative\n"
+"As such, data is neither guaranteed to be accurate nor to have any legal validity. It should be considered as orientative\n"
 "only.\n"
 "\n"
 "## Contact\n"
 "\n"
-"If you've got feedback or questions about the site, feel free to [get in "
-"touch](/contact).\n"
+"If you've got feedback or questions about the site, feel free to [get in touch](/contact).\n"
 "\n"
 msgstr ""
 
@@ -3806,8 +3549,7 @@ msgstr ""
 
 #: mplate_decoder/templates/mplate_decoder/mplate_confirm_delete.html
 #, python-format
-msgid ""
-"Are you sure you want to delete M-plate %(mplate.chassis_number_short)s?"
+msgid "Are you sure you want to delete M-plate %(mplate.chassis_number_short)s?"
 msgstr ""
 
 #: mplate_decoder/templates/mplate_decoder/mplate_confirm_delete.html
@@ -3849,9 +3591,7 @@ msgid "Decode your VW Bus M-plate (1968–1979)"
 msgstr ""
 
 #: mplate_decoder/templates/mplate_decoder/mplate_form.html
-msgid ""
-"Enter the codes from your VW Type 2 M-plate to decode its model, optional "
-"extras, paint and interior, production date and export destination."
+msgid "Enter the codes from your VW Type 2 M-plate to decode its model, optional extras, paint and interior, production date and export destination."
 msgstr ""
 
 #: mplate_decoder/templates/mplate_decoder/mplate_form.html
@@ -4031,14 +3771,11 @@ msgid "VW Type 2 identification: M-plate and engine number decoder"
 msgstr ""
 
 #: vw_type2_id/templates/home.html
-msgid ""
-"Identify your 1968–1979 Volkswagen Type 2 bus: decode its M-plate to find "
-"the model, optional extras, paint, production date and destination."
+msgid "Identify your 1968–1979 Volkswagen Type 2 bus: decode its M-plate to find the model, optional extras, paint, production date and destination."
 msgstr ""
 
 #: vw_type2_id/templates/home.html
-msgid ""
-"A set of tools to identify VW Type 2 vehicles for model years 1968 to 1979."
+msgid "A set of tools to identify VW Type 2 vehicles for model years 1968 to 1979."
 msgstr ""
 
 #: vw_type2_id/templates/home.html
@@ -4086,9 +3823,7 @@ msgid "Password reset"
 msgstr ""
 
 #: vw_type2_id/templates/registration/password_reset_form.html
-msgid ""
-"Forgotten your password? Enter your email address below, and we'll email "
-"instructions for setting a new one."
+msgid "Forgotten your password? Enter your email address below, and we'll email instructions for setting a new one."
 msgstr ""
 
 #: vw_type2_id/templates/registration/password_reset_form.html
