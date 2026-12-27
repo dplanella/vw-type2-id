@@ -6,7 +6,7 @@
 
 {% block meta %}
 {% blocktrans with chassis_number=object.chassis_number_short asvar title %}{{ heading }}: M-plate {{ chassis_number }} decoded{% endblocktrans %}
-{% include "head_meta.html" %}
+{% include "head_meta.html" with noindex=True shareable=True %}
 {% endblock %}
 
 {% block content %}

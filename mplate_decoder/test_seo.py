@@ -1,5 +1,6 @@
 import json
 import re
+from datetime import datetime, timezone
 
 from django.test import TestCase
 
@@ -63,6 +64,18 @@ class PlatePageTest(TestCase):
             f"/mplate/{PLATE['chassis_number_short']}/")
         self.assertContains(response, ' for Germany. ')
 
+    def test_plate_page_noindex(self):
+        """Plates stay out of search results but keep link previews."""
+        self.client.post('/mplate/decode/', PLATE)
+        url = f"/mplate/{PLATE['chassis_number_short']}/"
+        response = self.client.get(url)
+        self.assertContains(
+            response, '<meta name="robots" content="noindex, follow">')
+        self.assertNotContains(response, 'rel="canonical"')
+        self.assertContains(response, '<meta property="og:title" content="')
+        self.assertContains(response, '<meta property="og:url" '
+                            f'content="http://testserver{url}">')
+
 
 class IndexingTest(TestCase):
     """Indexable pages have a canonical link, others are noindex."""
@@ -105,6 +118,15 @@ class CrawlingTest(TestCase):
                     f"/mplate/{PLATE['chassis_number_short']}/"]:
             self.assertContains(response, f'<loc>http://testserver{url}</loc>')
         self.assertContains(response, '<lastmod>', count=1)
+
+    def test_sitemap_plate_lastmod(self):
+        """Plates count as modified when they became noindex, or later."""
+        self.client.post('/mplate/decode/', PLATE)
+        for updated, lastmod in [(2020, '2026-12-27'), (2030, '2030-01-01')]:
+            Mplate.objects.update(
+                updated_at=datetime(updated, 1, 1, tzinfo=timezone.utc))
+            self.assertContains(self.client.get('/sitemap.xml'),
+                                f'<lastmod>{lastmod}</lastmod>', count=1)
 
 
 class SharingTest(TestCase):
