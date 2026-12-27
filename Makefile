@@ -21,7 +21,7 @@ clean:
 
 messages:
 	@echo "Regenerating translation catalogs..."
-	python manage.py makemessages --all --keep-pot --add-location file \
+	python manage.py makemessages --all --keep-pot --no-wrap --add-location file \
 		--ignore=.venv --ignore=static
 	@# Undo changes that only touch the creation date
 	@for f in $$(git diff --name-only -- vw_type2_id/locale); do \
