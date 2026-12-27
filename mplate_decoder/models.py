@@ -229,7 +229,8 @@ class Mplate(Model):
                 color_name = gettext(interiorcolor.color_name)
                 material = gettext(interiorcolor.material)
             except ObjectDoesNotExist:
-                color_name = _(f"({interiorcolor_code}) Unknown color")
+                color_name = _("({interiorcolor_code}) Unknown color").format(
+                    interiorcolor_code=interiorcolor_code)
                 material = _("Unknown material")
             except MultipleObjectsReturned:
                 model_year = self.model_year
@@ -243,7 +244,9 @@ class Mplate(Model):
                 else:
                     color_name = (
                         _("Error while fetching interior color code:") +
-                        gettext(f" {interiorcolor_code}, year {model_year}"))
+                        gettext(" {interiorcolor_code}, year {model_year}").format(  # noqa: E501
+                            interiorcolor_code=interiorcolor_code,
+                            model_year=model_year))
                     material = _("Unknown material")
                     logger.error(color_name)
 
@@ -342,7 +345,8 @@ class MplateDecoder:
                 f'M-plate {attribute_name}: {value}')
         else:
             raise ValidationError(
-                _(f'MplateDecoder requires an mplate or {attribute_name}'))
+                _('MplateDecoder requires an mplate or {attribute_name}').format(  # noqa: E501
+                    attribute_name=attribute_name))
 
         return value
 
@@ -495,7 +499,7 @@ class MplateDecoder:
                 t2_model.extras_description
         else:
             model_description_dict['model_description'] = \
-                _(f"Unknown ({self.mplate.model_code})")
+                _("Unknown ({self.mplate.model_code})").format(self=self)
             model_description_dict['model_code_catalog'] = \
                 _("Unknown")
             model_description_dict['configuration_description'] = \
@@ -528,7 +532,10 @@ class MplateDecoder:
         else:
             model_year_code_len = len(model_year_code)
             raise ValidationError(
-                _(f"Invalid model year code length: {model_year_code_len}, code {model_year_code}, chassis no. {chassis_number_short}")  # noqa: E501
+                _("Invalid model year code length: {model_year_code_len}, code {model_year_code}, chassis no. {chassis_number_short}").format(  # noqa: E501
+                    model_year_code_len=model_year_code_len,
+                    model_year_code=model_year_code,
+                    chassis_number_short=chassis_number_short)
             )
 
         model_year = MODEL_YEAR_START.replace(
@@ -693,7 +700,8 @@ class MplateDecoder:
                     raise MultipleObjectsReturned
             except ObjectDoesNotExist:
                 # There is no such a code in the database
-                error_description = _(f"Unknown code, year {model_year}")
+                error_description = _("Unknown code, year {model_year}").format(  # noqa: E501
+                    model_year=model_year)
             except MultipleObjectsReturned:
                 m_code_query_set = Mcode.objects.filter(
                         m_code=m_code, years__contains=model_year)
@@ -702,7 +710,8 @@ class MplateDecoder:
                 except IndexError:
                     m_code_query_set = None
                     error_description = \
-                        _(f"Undefined code, year {model_year}")
+                        _("Undefined code, year {model_year}").format(
+                            model_year=model_year)
 
             if m_code_query_set:
                 description = gettext(m_code_query_set.description)
@@ -769,7 +778,8 @@ class MplateDecoder:
             else:
                 # The export code is not on the database
                 destination_description = \
-                    _(f"Unknown ({export_destination_code})")
+                    _("Unknown ({export_destination_code})").format(
+                        export_destination_code=export_destination_code)
         else:
             # The export code hasn't been specified on M-plate form submission
             destination_description = "Not specified"
@@ -812,14 +822,19 @@ class MplateDecoder:
                             f", {export_destination.region}"
                     if export_destination.port:
                         destination_country_description = \
-                            _(f"{destination_country_description} via {export_destination.port}")  # noqa: E501
+                            _("{destination_country_description} via {export_destination.port}").format(  # noqa: E501
+                                destination_country_description=destination_country_description,  # noqa: E501
+                                export_destination=export_destination)
                     elif export_destination.city:
                         destination_country_description = \
-                            _(f"{destination_country_description} via {export_destination.city}")  # noqa: E501
+                            _("{destination_country_description} via {export_destination.city}").format(  # noqa: E501
+                                destination_country_description=destination_country_description,  # noqa: E501
+                                export_destination=export_destination)
             else:
                 # The export code is not on the database
                 destination_country_description = \
-                    _(f"Unknown ({export_destination_code})")
+                    _("Unknown ({export_destination_code})").format(
+                        export_destination_code=export_destination_code)
         else:
             # The export code hasn't been specified on M-plate form submission
             destination_country_description = _("Not specified")
@@ -884,7 +899,8 @@ class MplateDecoder:
 
         if not exteriorcolor:
             exteriorcolor_description = \
-                _(f"Unknown exterior color code ({exteriorcolor_code})")
+                _("Unknown exterior color code ({exteriorcolor_code})").format(
+                    exteriorcolor_code=exteriorcolor_code)
 
             return exteriorcolor_description
 
@@ -895,7 +911,8 @@ class MplateDecoder:
             color_name_body = gettext(color_body.color_name)
         except ObjectDoesNotExist:
             color_name_body = \
-                _(f"Unknown color ({exteriorcolor.lacquer_code_body})")
+                _("Unknown color ({exteriorcolor.lacquer_code_body})").format(
+                    exteriorcolor=exteriorcolor)
 
         lacquer_code_roof = exteriorcolor.lacquer_code_roof
         if lacquer_code_roof:
@@ -906,17 +923,23 @@ class MplateDecoder:
                 color_name_roof = gettext(color_roof.color_name)
             except ObjectDoesNotExist:
                 color_name_roof = \
-                    _(f"Unknown color ({exteriorcolor.lacquer_code_roof})")
+                    _("Unknown color ({exteriorcolor.lacquer_code_roof})").format(  # noqa: E501
+                        exteriorcolor=exteriorcolor)
         else:
             lacquer_code_roof = exteriorcolor.lacquer_code_body
             color_name_roof = color_name_body
 
         if exteriorcolor.remarks:
-            remarks = "\n" + gettext(f"Remarks: {exteriorcolor.remarks}")
+            remarks = "\n" + gettext("Remarks: {exteriorcolor.remarks}").format(  # noqa: E501
+                exteriorcolor=exteriorcolor)
 
         exteriorcolor_description = \
-            _(f'''Body: {color_name_body} ({exteriorcolor.lacquer_code_body})
-            Roof: {color_name_roof} ({lacquer_code_roof})''')
+            _('''Body: {color_name_body} ({exteriorcolor.lacquer_code_body})
+            Roof: {color_name_roof} ({lacquer_code_roof})''').format(
+                color_name_body=color_name_body,
+                exteriorcolor=exteriorcolor,
+                color_name_roof=color_name_roof,
+                lacquer_code_roof=lacquer_code_roof)
 
         if remarks:
             exteriorcolor_description += '\n' + remarks

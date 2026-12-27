@@ -29,6 +29,8 @@ urlpatterns = [
 ]
 
 SITE_NAME = _("VW Type 2 ID")
-admin.site.site_header = _(f"{SITE_NAME} Admin")
-admin.site.site_title = _(f"{SITE_NAME} Admin Portal")
-admin.site.index_title = _(f"Welcome to {SITE_NAME} Admin Portal")
+admin.site.site_header = _("{SITE_NAME} Admin").format(SITE_NAME=SITE_NAME)
+admin.site.site_title = _("{SITE_NAME} Admin Portal").format(
+    SITE_NAME=SITE_NAME)
+admin.site.index_title = _("Welcome to {SITE_NAME} Admin Portal").format(
+    SITE_NAME=SITE_NAME)

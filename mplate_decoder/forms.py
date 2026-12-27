@@ -58,7 +58,9 @@ class MplateCreateForm(ModelForm):
         # 1. Check for correct length
         if len(data) < MODEL_6869_YEAR_CHASSIS_NR_LEN:
             raise ValidationError(
-                _(f"Minimum digits: {MODEL_6869_YEAR_CHASSIS_NR_LEN} (mod. 68-68) or {MODEL_7079_YEAR_CHASSIS_NR_LEN} digits (mod. 70-79)"))  # noqa: E501
+                _("Minimum digits: {MODEL_6869_YEAR_CHASSIS_NR_LEN} (mod. 68-68) or {MODEL_7079_YEAR_CHASSIS_NR_LEN} digits (mod. 70-79)").format(  # noqa: E501
+                    MODEL_6869_YEAR_CHASSIS_NR_LEN=MODEL_6869_YEAR_CHASSIS_NR_LEN,  # noqa: E501
+                    MODEL_7079_YEAR_CHASSIS_NR_LEN=MODEL_7079_YEAR_CHASSIS_NR_LEN))  # noqa: E501
 
         # 2. Check for correct format
         if not re.match("^[0-9]{7,8}$", data):
@@ -103,7 +105,8 @@ class MplateCreateForm(ModelForm):
             mplate_link = f'<a href="{mplate_url}">M-plate {data}</a>'
             self.saved_data['chassis_number_short'] = data
             raise ValidationError(
-                _(f'M-Plate already exists. View {mplate_link}.'))
+                _('M-Plate already exists. View {mplate_link}.').format(
+                    mplate_link=mplate_link))
 
         return data
 
@@ -137,12 +140,15 @@ class MplateCreateForm(ModelForm):
                 for mcode in mcodes_list:
                     if len(mcode) != MCODE_LEN:
                         raise ValidationError(
-                            _(f"Code: {mcode}. M-code length should be {MCODE_LEN} digits or letters")  # noqa: E501
+                            _("Code: {mcode}. M-code length should be {MCODE_LEN} digits or letters").format(  # noqa: E501
+                                mcode=mcode,
+                                MCODE_LEN=MCODE_LEN)
                         )
                 data = ' '.join(mcodes_list)
             else:
                 raise ValidationError(
-                    _(f"Minimum M-code length: {MCODE_LEN} digits or letters")
+                    _("Minimum M-code length: {MCODE_LEN} digits or letters").format(  # noqa: E501
+                        MCODE_LEN=MCODE_LEN)
                 )
 
         return data
@@ -168,7 +174,8 @@ class MplateCreateForm(ModelForm):
 
         if len(data) < PAINT_AND_INTERIOR_LEN:
             raise ValidationError(
-                _(f"Minimum paint and interior code length: {PAINT_AND_INTERIOR_LEN} digits or letters")  # noqa: E501
+                _("Minimum paint and interior code length: {PAINT_AND_INTERIOR_LEN} digits or letters").format(  # noqa: E501
+                    PAINT_AND_INTERIOR_LEN=PAINT_AND_INTERIOR_LEN)
             )
 
         return data
@@ -212,8 +219,8 @@ class MplateCreateForm(ModelForm):
                         _("Invalid production date. Please double check."))
             except ValueError as exc:
                 raise ValidationError(
-                    _(f"Invalid production date ({exc}). "
-                      "Please double check."))
+                    _("Invalid production date ({exc}). "
+                      "Please double check.").format(exc=exc))
         # Model year is 70-79, check if valid production date
         else:
             if not re.match("^([0][1-9]|[1-4][0-9]|5[0-2])[1-6]$", data):
@@ -244,7 +251,8 @@ class MplateCreateForm(ModelForm):
 
             if len(data) < EXPORT_DESTINATION_LEN:
                 raise ValidationError(
-                    _(f"Minimum destination country length: {EXPORT_DESTINATION_LEN} letters or digits")  # noqa: E501
+                    _("Minimum destination country length: {EXPORT_DESTINATION_LEN} letters or digits").format(  # noqa: E501
+                        EXPORT_DESTINATION_LEN=EXPORT_DESTINATION_LEN)
                 )
 
         return data
@@ -255,7 +263,8 @@ class MplateCreateForm(ModelForm):
 
         if len(data.strip()) < MODEL_LEN:
             raise ValidationError(
-                _(f"Minimum model code length: {MODEL_LEN} digits")
+                _("Minimum model code length: {MODEL_LEN} digits").format(
+                    MODEL_LEN=MODEL_LEN)
             )
 
         VALID_MODELS = VwType2Model.objects.values_list('model', flat=True)
@@ -285,7 +294,8 @@ class MplateCreateForm(ModelForm):
 
         if len(data) < AGGREGATE_CODE_LEN:
             raise ValidationError(
-                _(f"Minimum aggregate code length: {AGGREGATE_CODE_LEN} digits")  # noqa: E501
+                _("Minimum aggregate code length: {AGGREGATE_CODE_LEN} digits").format(  # noqa: E501
+                    AGGREGATE_CODE_LEN=AGGREGATE_CODE_LEN)
             )
 
         valid_aggregates = []

@@ -10,7 +10,11 @@ from django.utils.translation import override
 
 from mplate_decoder.forms import MplateCreateForm
 from mplate_decoder.management.commands import export_db_strings
-from mplate_decoder.models import ExportDestination, Mplate
+from mplate_decoder.models import (
+    ExportDestination,
+    Mplate,
+    MplateDecoder,
+)
 
 
 class ExportDbStringsTest(TestCase):
@@ -82,6 +86,29 @@ class ReferenceDataTranslationTest(TestCase):
                 form.cleaned_data = {'aggregate_code': '13'}
                 with self.assertRaises(ValidationError):
                     form.clean_aggregate_code()
+
+
+class MessageWithValuesTranslationTest(TestCase):
+    """Messages are translated before their values are filled in."""
+
+    def test_form_message(self):
+        form = MplateCreateForm()
+        form.cleaned_data = {'model_code': '23'}
+        for language, message in [
+                ('en', 'Minimum model code length: 4 digits'),
+                ('ca', 'Llargada mínima del codi de model: 4 dígits')]:
+            with self.subTest(language=language), override(language):
+                with self.assertRaises(ValidationError) as error:
+                    form.clean_model_code()
+                self.assertEqual(error.exception.messages, [message])
+
+    def test_plate_message(self):
+        decoder = MplateDecoder()
+        for language, message in [('en', 'Unknown code, year 1972'),
+                                  ('ca', 'Codi desconegut, any 1972')]:
+            with self.subTest(language=language), override(language):
+                self.assertEqual(decoder.decode_mcodes('Z99', '', '22138101'),
+                                 {'M Z99': message})
 
 
 class StoreDestinationCountryMigrationTest(TestCase):
