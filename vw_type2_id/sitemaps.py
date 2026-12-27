@@ -15,7 +15,7 @@ class StaticSitemap(Sitemap):
         return ['home', 'mplate_decoder:mplate_index',
                 'mplate_decoder:mplate_create',
                 'mplate_decoder:mplate_metrics',
-                'mplate_decoder:mplate_about', 'contact']
+                'mplate_decoder:mplate_about']
 
     def location(self, item):
         return reverse(item)

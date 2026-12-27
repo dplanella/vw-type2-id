@@ -114,7 +114,7 @@ class CrawlingTest(TestCase):
         self.client.post('/mplate/decode/', PLATE)
         response = self.client.get('/sitemap.xml')
         for url in ['/', '/mplate/', '/mplate/decode/', '/mplate/metrics/',
-                    '/mplate/about/', '/contact/',
+                    '/mplate/about/',
                     f"/mplate/{PLATE['chassis_number_short']}/"]:
             self.assertContains(response, f'<loc>http://testserver{url}</loc>')
         self.assertContains(response, '<lastmod>', count=1)
