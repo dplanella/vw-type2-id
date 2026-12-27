@@ -7,7 +7,7 @@ A set of tools to identify VW Type 2 vehicles for model years 1968 to 1979.
 
 ![Type 2 ID](https://i.imgur.com/DWkcx2v.gif)
 
-https://vw-type2-id.xyz/
+https://type2-id.com/
 
 Developed with:
 - [Django](https://www.djangoproject.com/)
@@ -16,9 +16,9 @@ Developed with:
 
 ### M-plate decoder
 
-The main app on the site: decode the [M-plate](https://vw-type2-id.xyz/mplate/) and find production data for your bus. 
+The main app on the site: decode the [M-plate](https://type2-id.com/mplate/) and find production data for your bus. 
 
-https://vw-type2-id.xyz/mplate/decode/
+https://type2-id.com/mplate/decode/
 
 #### Development
 
